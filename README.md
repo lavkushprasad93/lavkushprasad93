@@ -6,7 +6,7 @@ I'm a B.Tech Computer Science & Engineering (Artificial Intelligence)
 student interested in building intelligent, data-driven applications
 that combine AI/ML, software engineering, and cybersecurity.
 
-Currently working as a **Software Development & AI/ML Intern at RSAC UP,
+**Software Development & AI/ML Intern at RSAC UP,
 Lucknow**, where I contribute to Decision Support Systems, web
 applications, backend services, and ML integration.
 
