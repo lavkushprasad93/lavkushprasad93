@@ -70,7 +70,7 @@ Python • C++ • JavaScript • SQL
 
 ### AI / Machine Learning
 
-TensorFlow • Keras • Scikit-learn • Pandas • NumPy
+TensorFlow • PyTorch • Keras • Scikit-learn • Pandas • NumPy
 • Matplotlib • Seaborn
 
 ### Computer Vision
